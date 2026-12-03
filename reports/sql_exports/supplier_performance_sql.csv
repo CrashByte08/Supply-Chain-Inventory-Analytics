@@ -1,0 +1,5 @@
+"supplier","total_records","avg_lead_time","accuracy_rate_pct","backorder_rate_pct","lead_time_rank"
+"Supplier A",312,15.23,92.31,7.05,1
+"Supplier C",275,15.54,89.45,9.09,2
+"Supplier D",303,16.00,91.42,12.21,3
+"Supplier B",310,16.17,91.94,10.32,4

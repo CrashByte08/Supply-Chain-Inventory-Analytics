@@ -1,0 +1,5 @@
+"region","total_records","total_units_sold","avg_lead_time","accuracy_rate_pct","backorder_rate_pct","avg_capacity_utilisation"
+"North",317,170175.0,16.11,91.17,11.04,36.89
+"West",317,168452.0,15.78,91.48,9.15,35.52
+"East",284,153047.0,15.49,93.31,8.10,34.13
+"South",282,148997.0,15.53,89.36,10.28,35.22

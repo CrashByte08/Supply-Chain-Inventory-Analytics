@@ -1,0 +1,5 @@
+supplier,average_lead_time,maximum_lead_time,total_orders
+Supplier B,16.170967741935485,29,310
+Supplier D,16.0,29,303
+Supplier C,15.538181818181819,29,275
+Supplier A,15.23397435897436,29,312
